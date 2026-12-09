@@ -1,4 +1,4 @@
-# Artisan App FAQ Chatbot
+# HomeTrust App FAQ Chatbot
 
 An FAQ chatbot that matches a user's question to the closest FAQ using TF-IDF and cosine similarity.
 
